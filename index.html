@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Poster Idea Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🎨 AI Poster Idea Generator</h1>
+
+  <div class="input-section">
+    <input type="text" id="prompt" placeholder="Enter your idea (e.g. Tech Fest)">
+    
+    <select id="type">
+      <option>Event Poster</option>
+      <option>Advertisement</option>
+      <option>Social Media</option>
+      <option>Movie Poster</option>
+    </select>
+
+    <select id="style">
+      <option>Cyberpunk</option>
+      <option>Minimal</option>
+      <option>Vintage</option>
+      <option>Futuristic</option>
+      <option>Neon</option>
+    </select>
+
+    <button onclick="generateIdeas()">Generate Ideas 🚀</button>
+  </div>
+
+  <div id="loader" class="hidden">Generating...</div>
+
+  <div id="output"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
